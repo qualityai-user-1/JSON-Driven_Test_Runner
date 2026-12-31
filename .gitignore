@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+
+# Node.js / TypeScript / JavaScript
+node_modules/
+dist/
+coverage/
+
+# Java
+*.class
+target/
+
+# C#
+bin/
+obj/
+
+# Rust
+target/
+
+# Go
+*.exe
+*.test
+
+# C / C++
+*.o
+*.obj
+*.out
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,150 @@
+{
+  "name": "Sample regression",
+  "cases": [
+    {
+      "id": "TC001",
+      "name": "Addition works",
+      "priority": "P0",
+      "tags": [
+        "smoke",
+        "math"
+      ],
+      "steps": [
+        {
+          "action": "add",
+          "args": [
+            2,
+            3
+          ],
+          "save_as": "total"
+        },
+        {
+          "action": "assert_equal",
+          "args": [
+            "$total",
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC002",
+      "name": "Greeting is built",
+      "priority": "P1",
+      "tags": [
+        "smoke",
+        "text"
+      ],
+      "steps": [
+        {
+          "action": "concat",
+          "args": [
+            "Hello, ",
+            "QA"
+          ],
+          "save_as": "msg"
+        },
+        {
+          "action": "assert_contains",
+          "args": [
+            "$msg",
+            "QA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC003",
+      "name": "User record lookup",
+      "priority": "P1",
+      "tags": [
+        "data"
+      ],
+      "steps": [
+        {
+          "action": "set",
+          "args": [
+            {
+              "role": "tester"
+            }
+          ],
+          "save_as": "user"
+        },
+        {
+          "action": "get",
+          "args": [
+            "$user",
+            "role"
+          ],
+          "save_as": "role"
+        },
+        {
+          "action": "assert_equal",
+          "args": [
+            "$role",
+            "tester"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC004",
+      "name": "Intentional failure demo",
+      "priority": "P2",
+      "tags": [
+        "demo"
+      ],
+      "steps": [
+        {
+          "action": "multiply",
+          "args": [
+            4,
+            5
+          ],
+          "save_as": "x"
+        },
+        {
+          "action": "assert_less",
+          "args": [
+            "$x",
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC005",
+      "name": "Intentional error demo",
+      "priority": "P2",
+      "tags": [
+        "demo"
+      ],
+      "steps": [
+        {
+          "action": "divide",
+          "args": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC006",
+      "name": "Skipped case",
+      "priority": "P2",
+      "tags": [
+        "demo"
+      ],
+      "steps": [
+        {
+          "action": "set",
+          "args": [
+            1
+          ]
+        }
+      ],
+      "skip": true
+    }
+  ]
+}

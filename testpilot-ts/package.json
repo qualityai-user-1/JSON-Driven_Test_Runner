@@ -1,0 +1,14 @@
+{
+  "name": "testpilot-ts",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/main.js",
+    "test": "tsc && node --test dist/tests/app.test.js"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "@types/node": "20.16.10"
+  }
+}
